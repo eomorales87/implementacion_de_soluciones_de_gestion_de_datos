@@ -1,0 +1,22 @@
+{
+  "_id": "prod_1234",
+  "sku": "ABC-123",
+  "name": "Cafetera X",
+  "category": "Electrodomésticos",
+  "attributes": {
+    "color": "negro",
+    "capacidad_ml": 1200
+  },
+  "price": 1299.0,
+  "inventory": [
+    {
+      "store_id": "s1",
+      "qty": 10
+    },
+    {
+      "store_id": "s2",
+      "qty": 5
+    }
+  ],
+  "updated_at": "2025-09-08T12:00:00Z"
+}
